@@ -28,29 +28,47 @@
 
 ### 第2阶段：中级PHP程序员
 
-	重点：提高针对LNMP的技能，能够更全面的对LNMP有熟练的应用。
-	目标：能够随时随地搭建好LNMP环境，快速完成常规配置；能够追查解决大部分遇到的开发和线上环境的问题；能够独立承担中型系统的构架和开发工作；能够在大型系统中承担某个中型模块的开发工作；
+    重点：提高针对LNMP的技能，能够更全面的对LNMP有熟练的应用。
+    目标：能够独立完复杂需求，能够追查解决大部分遇到的开发和线上环境的问题；能够独立承担中型系统的构架和开发工作；能够在大型系统中承担某个中型模块的开发工作；
 
 1. Linux: 
-	在第一阶段的基础上面，能够流畅的使用Shell脚本来完成很多自动化的工作；awk/sed/perl 也操作的不错，能够完成很多文本处理和数据统计等工作；基本能够安装大部分非特殊的Linux程序（包括各种库、包、第三方依赖等等，比如Redis/Sphinx/xunsearch/SVN/Git之类的）；
-	了解基本的Linux服务，知道如何查看Linux的性能指标数据，知道基本的Linux下面的问题跟踪等。
+     在第一阶段的基础上面，能够流畅的使用Shell脚本来完成很多自动化的工作；
+     能够通过源码编译相关软件； 
+     熟悉PHP经常的系统优化流程(php,mysql索引优化,linux内存，磁盘,cpu相关命令)；
+     网络编程（Socket,epoll,select）
+     协议（Http/Https/Tcpip/Udp）
+     常见编码（2个以上）：protobuf,json,thirft
+     了解开发流程规范：git/gerrit,docker
+2. 开源软件
+     Mysql,Redis,RabbitMq,kafka,ES，ELK，Zabbix，Zipkin，LevelDb 了解5个以上
 
-2. Nginx: 
-	在第一阶段的基础上面，了解复杂一些的Nginx配置；包括 多核配置、events、proxy_pass，sendfile/tcp_配置，知道超时等相关配置和性能影响；知道nginx除了web server，还能够承担代理服务器、反向静态服务器等配置；
-	知道基本的nginx配置调优；知道如何配置权限、编译一个nginx扩展到nginx；知道基本的nginx运行原理（master/worker机制，epoll），知道为什么nginx性能比apache性能好等知识；
-	理解Nginx的网络模型，理解Nginx所解决的问题及相关配置方法。理解Nginx与Apache的区别，理解Nginx 到PHP的网络通讯。
+3. Mysql 
+    分库分表
+    高可用
+    慢查询
+    读写分离，数据同步
+    索引优化
+    B+Tree，存储原理，索引原理
 
-3. MySQL/redis：
-	在第一阶段的基础上面，在MySQL开发方面，掌握很多小技巧，包括常规SQL优化（group by/order by/rand优化等）；
-	除了能够搭建MySQL，还能够冷热备份MySQL数据，还知道影响innodb/myisam性能的配置选项（比如key_buffer/query_cache/sort_buffer/innodb_buffer_pool_size/innodb_flush_log_at_trx_commit等），
-	也知道这些选项配置成为多少值合适；另外也了解一些特殊的配置选项，比如 知道如何搭建mysql主从同步的环境，知道各个binlog_format的区别；
-	知道MySQL的性能追查，包括slow_log/explain等，还能够知道基本的索引建立处理等知识；原理方面了解基本的MySQL的架构（Server+存储引擎），知道基本的InnoDB/MyISAM索引存储结构和不同（聚簇索引，B树）；
-	知道基本的InnoDB事务处理机制；了解大部分MySQL异常情况的处理方案（或者知道哪儿找到处理方案）。
-
-4. Redis/Memcached：
-在大部分中型系统里面一定会涉及到缓存处理，所以一定要了解基本的缓存；知道Memcached和Redis的异同和应用场景，能够独立安装 Redis/Memcached，了解Memcahed的一些基本特性和限制，比如最大的value值，知道PHP跟他们的使用结合；Redis了解基本工作原理和使用，了解常规的数据类型，知道什么场景应用什么类型，了解Redis的事务等等。原理部分，能够大概了解Memcached的内存结构（slab机制），redis就了解常用数据类型底层实现存储结构（SDS/链表/SkipList/HashTable）等等，顺便了解一下Redis的事务、RDB、AOF等机制更好
-
-5. PHP：
+4. 网络编程
+   Swoole 
+   Nginx->php-fpm 网络模型,进程管理
+   同步编程，异步编程
+   了解多进程，多线程，协程 
+   socket 编程
+5. Redis
+   常用数据结构
+   集群机制
+   事务、RDB、AOF等机制
+   
+6. PHP
+   设计模式
+   生命周期管理
+   进程管理
+   OpCache原理
+   源码编译，扩展
+   可对框架做改造
+   
 除了第一阶段的能力，安装配置方面能够随意安装PHP和各种第三方扩展的编译安装配置；了解php-fpm的大部分配置选项和含义（如max_requests/max_children/request_terminate_timeout之类的影响性能的配置），知道mod_php/fastcgi的区别；在PHP方面已经能够熟练各种基础技术，还包括各种深入些的PHP，包括对PHP面向对象的深入理解/SPL/语法层面的特殊特性比如反射之类的；在框架方面已经阅读过最少一个以上常规PHP MVC框架的代码了，知道基本PHP框架内部实现机制和设计思想；在PHP开发中已经能够熟练使用常规的设计模式来应用开发（抽象工厂/单例/观察者/命令链/策略/适配器 等模式）；建议开发自己的PHP MVC框架来充分让开发自由化，让自己深入理解MVC模式，也让自己能够在业务项目开发里快速升级；熟悉PHP的各种代码优化方法，熟悉大部分PHP安全方面问题的解决处理；熟悉基本的PHP执行的机制原理（Zend引擎/扩展基本工作机制）；
 
 6. C/C++： 
