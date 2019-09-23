@@ -1,27 +1,26 @@
 ### 第1阶段：初级PHP程序员
 
-目标：能在linux搭建开发环境，会使用TP框架开发简单的需求
-能够完成基本的LNMP环境安装，简单配置维护；能够做基本的简单系统的PHP开发；能够在PHP中型系统中支持某个PHP功能模块的开发。
-时间：完成本阶段的时间因人而异，有的成长快半年一年就过了，成长慢的两三年也有。
+目标：能在linux搭建开发环境（Nginx,Mysql,PHP,Redis），会使用TP框架开发简单的需求
+时间：两年左右。
 
 1.Linux： 
-	基本命令、操作、启动、基本服务配置（包括rpm安装文件，各种服务配置等）；会写简单的shell脚本和awk/sed 脚本命令等。
+    常见的文件操作，进程，端口，磁盘，VI,权限，crontab
+    会写简单的shell脚本； 
 
 2.Nginx： 
 	做到能够安装配置nginx+php，知道基本的nginx核心配置选项，知道 server/fastcgi_pass/access_log 等基础配置，目标是能够让nginx+php_fpm顺利工作。
 
 3.MySQL： 
-	会搭建mysql，并设置密码，会常见的数据库管理命令，了解常见字段编码的区别，知道不同字段类型的区别。
+	会搭建mysql，并设置密码，会常见的数据库管理命令，了解常见字段编码的区别，知道不同字段类型的区别； 熟悉命令行操作; 
+        SQL 注入。
 
 4.PHP：
-
-	基本语法数组、字符串、数据库、XML、Socket、GD/ImageMgk图片处理等等；、
-	熟悉各种跟MySQL操作链接的api（mysql/mysqli/PDO）；
-	知道常规熟练使用的PHP框架（ThinkPHP、Zendframework、Yii、Yaf等）；
-	了解MVC的运行机制，可快速搭建MVC框架。
+       会使用开源库，操作 mysql,redis,json,xml
+       了解框架路由，MVC，类库加载等原理，会写简单的路由，mvc框架。
+       熟悉2个以上常见的PHP框架（ThinkPHP、Zendframework、Yii、Yaf等）；
 
 5.web大前端：
-	必须要熟悉DIV+CSS+JavaScript，了解 Vue.js、React.js、Angular.js，知道其区别。
+       要熟悉DIV+CSS+JavaScript+H5+Ajax用法，了解 Vue.js、React.js、Angular.js 与原生的区别。
 
 6.开发系统设计：
 	最好能够独立完成小型系统的基本设计，其中包括简单的数据库设计，能够完成基本的：浏览器 -> Nginx+PHP -> 数据库 架构的设计开发工作；能够支撑每天几十万到数百万流量网站的开发维护工作；
