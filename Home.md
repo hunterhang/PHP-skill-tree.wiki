@@ -8,22 +8,22 @@
     会写简单的shell脚本； 
 
 2.Nginx： 
-	做到能够安装配置nginx+php，知道基本的nginx核心配置选项，知道 server/fastcgi_pass/access_log 等基础配置，目标是能够让nginx+php_fpm顺利工作。
+    做到能够安装配置nginx+php，知道基本的nginx核心配置选项，知道 server/fastcgi_pass/access_log 等基础配置，目标是能够让nginx+php_fpm顺利工作。
 
 3.MySQL： 
-	会搭建mysql，并设置密码，会常见的数据库管理命令，了解常见字段编码的区别，知道不同字段类型的区别； 熟悉命令行操作; 
-        SQL 注入。
+    会搭建mysql，并设置密码，会常见的数据库管理命令，了解常见字段编码的区别，知道不同字段类型的区别； 熟悉命令行操作; 
+    SQL 注入。
 
 4.PHP：
-       会使用开源库，操作 mysql,redis,json,xml
-       了解框架路由，MVC，类库加载等原理，会写简单的路由，mvc框架。
-       熟悉2个以上常见的PHP框架（ThinkPHP、Zendframework、Yii、Yaf等）；
+    会使用开源库，操作 mysql,redis,json,xml； 
+    了解框架路由，MVC，类库加载等原理，会写简单的路由，mvc框架； 
+    熟悉2个以上常见的PHP框架（ThinkPHP、Zendframework、Yii、Yaf等）。
 
 5.web大前端：
-       要熟悉DIV+CSS+JavaScript+H5+Ajax用法，了解 Vue.js、React.js、Angular.js 与原生的区别。
+    要熟悉DIV+CSS+JavaScript+H5+Ajax用法，了解 Vue.js、React.js、Angular.js 与原生的区别。
 
 6.开发系统设计：
-	最好能够独立完成小型系统的基本设计，其中包括简单的数据库设计，能够完成基本的：浏览器 -> Nginx+PHP -> 数据库 架构的设计开发工作；能够支撑每天几十万到数百万流量网站的开发维护工作；
+    最好能够独立完成小型系统的基本设计，其中包括简单的数据库设计，能够完成基本的：浏览器 -> Nginx+PHP -> 数据库 架构的设计开发工作；
 
 
 ### 第2阶段：中级PHP程序员
