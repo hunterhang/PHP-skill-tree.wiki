@@ -8,7 +8,7 @@
 
 1) Experience in the development and operation of Tencent platform, and experience from 0-1 process;
 
-2) 精通敏捷开发管理流程，已应用于腾讯、YY等大公司；Proficient in the management process of agile development, and have been applied in large companies such as Tencent and YY;
+2) 精通敏捷开发管理流程，已应用于腾讯、YY等大公司；Proficient in the management of agile development, and have been applied in large companies such as Tencent and YY;
 
 3) 熟悉微服务架构设计、并发编程、多rpc框架、分布式系统设计思想：Familiar with micro-service architecture design, concurrent programming, multiple RPC frameworks, and distributed system design ideas;
 
