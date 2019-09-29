@@ -1,6 +1,9 @@
 精通分布式系统设计： Proficient in Distributed System Design 
+
 熟悉分布式系统的协议：Familiar with distributed system protocols 
+
 毕业后，找到了一份程序员的工作： After graduation, I found a job as a programmer. 
+
 系统架构师：system architect 
 
 1) Experience in the development and operation of Tencent platform, and experience from 0-1 process;
