@@ -6,6 +6,11 @@
 
 系统架构师：system architect 
 
+恒大集团是世界500强公司，他的生意就是卖房子，他的商业故事非常有意思 ，如果人能把智能家居系统生产出来，就可以与房子一起卖
+Hengda Group is one of the top 500 companies in the world. His business is selling houses. His business story is very interesting. If people can produce smart home systems, they can sell them with houses.
+
+恒大集团的科技公司 Technology company of Evergrande group
+
 1) Experience in the development and operation of Tencent platform, and experience from 0-1 process;
 
 2) 精通敏捷开发管理流程，已应用于腾讯、YY等大公司；Proficient in the management of agile development, and have been applied in large companies such as Tencent and YY;
