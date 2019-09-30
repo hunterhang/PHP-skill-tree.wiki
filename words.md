@@ -1,3 +1,6 @@
+首先，我介绍一下子我自己，我在2010年毕业 于南昌 航空大学，在二年级时开始自学PHP编程：
+First of all, let me introduce myself. I graduated from Nanchang Aviation University in 2010 and began to learn PHP programming by myself in my second year.
+
 精通，熟悉 Proficient in /Familiar with distributed system protocols 
 
 毕业后，找到了一份程序员的工作： After graduation, I found a job as a programmer. 
