@@ -2,7 +2,7 @@
 
 毕业后，找到了一份程序员的工作： After graduation, I found a job as a programmer. 
 
-系统架构师：system architect 
+系统架构师：system designer
 
 恒大集团是世界500强公司，他的生意就是卖房子，他的商业故事非常有意思 ，如果人能把智能家居系统生产出来，就可以与房子一起卖
 Hengda Group is one of the top 500 companies in the world. His business is selling houses. His business story is very interesting. If people can produce smart home systems, they can sell them with houses.
