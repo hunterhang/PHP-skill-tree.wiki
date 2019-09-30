@@ -1,6 +1,4 @@
-精通分布式系统设计： Proficient in Distributed System Design 
-
-熟悉分布式系统的协议：Familiar with distributed system protocols 
+精通，熟悉 Proficient in /Familiar with distributed system protocols 
 
 毕业后，找到了一份程序员的工作： After graduation, I found a job as a programmer. 
 
